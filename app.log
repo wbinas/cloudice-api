@@ -1,0 +1,63 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2025-11-05T00:52:03.819Z  INFO 673480 --- [cloudice] [           main] c.s.cloudice.CloudiceApplication         : Starting CloudiceApplication v0.0.1-SNAPSHOT using Java 17.0.16 with PID 673480 (/home/ec2-user/cloudice-api/target/cloudice-0.0.1-SNAPSHOT.jar started by ec2-user in /home/ec2-user/cloudice-api)
+2025-11-05T00:52:03.823Z  INFO 673480 --- [cloudice] [           main] c.s.cloudice.CloudiceApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-11-05T00:52:05.645Z  INFO 673480 --- [cloudice] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-05T00:52:05.740Z  INFO 673480 --- [cloudice] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 80 ms. Found 1 JPA repository interface.
+2025-11-05T00:52:06.646Z  INFO 673480 --- [cloudice] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-11-05T00:52:06.674Z  INFO 673480 --- [cloudice] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-05T00:52:06.674Z  INFO 673480 --- [cloudice] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-11-05T00:52:06.730Z  INFO 673480 --- [cloudice] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-05T00:52:06.732Z  INFO 673480 --- [cloudice] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2751 ms
+2025-11-05T00:52:07.088Z  INFO 673480 --- [cloudice] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-05T00:52:07.226Z  INFO 673480 --- [cloudice] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-11-05T00:52:07.294Z  INFO 673480 --- [cloudice] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-05T00:52:07.849Z  INFO 673480 --- [cloudice] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-05T00:52:07.953Z  INFO 673480 --- [cloudice] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-05T00:52:08.640Z  INFO 673480 --- [cloudice] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@a95cb11
+2025-11-05T00:52:08.643Z  INFO 673480 --- [cloudice] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-05T00:52:08.744Z  WARN 673480 --- [cloudice] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-05T00:52:08.800Z  INFO 673480 --- [cloudice] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-05T00:52:10.289Z  INFO 673480 --- [cloudice] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-05T00:52:10.415Z  INFO 673480 --- [cloudice] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-05T00:52:11.951Z  WARN 673480 --- [cloudice] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-05T00:52:12.635Z  INFO 673480 --- [cloudice] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-11-05T00:52:12.683Z  INFO 673480 --- [cloudice] [           main] c.s.cloudice.CloudiceApplication         : Started CloudiceApplication in 9.753 seconds (process running for 11.25)
+2025-11-05T00:52:22.242Z  INFO 673480 --- [cloudice] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-05T00:52:22.242Z  INFO 673480 --- [cloudice] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-05T00:52:22.243Z  INFO 673480 --- [cloudice] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate: select s1_0.id,s1_0.descricao,s1_0.em_estoque,s1_0.imagem_url,s1_0.preco,s1_0.sabor from sorvetes s1_0 where s1_0.id=?
+Hibernate: update sorvetes set descricao=?,em_estoque=?,imagem_url=?,preco=?,sabor=? where id=?
+2025-11-05T00:52:42.031Z  INFO 673480 --- [cloudice] [nio-8080-exec-4] o.apache.coyote.http11.Http11Processor   : Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+
+java.lang.IllegalArgumentException: Invalid character found in method name [0x160x030x010x000xee0x010x000x000xea0x030x030x990x920xdb0x9e0x93U0xcbdk0xca_,0x0e0xa10x9f0xa20xf40xdb0x07A~0xc80x0bcx0xef0xc4g80x80y0xab ]. HTTP method names must be tokens
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:403) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:271) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1776) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.46.jar!/:na]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+Hibernate: select s1_0.id,s1_0.descricao,s1_0.em_estoque,s1_0.imagem_url,s1_0.preco,s1_0.sabor from sorvetes s1_0 where s1_0.id=?
+Hibernate: update sorvetes set descricao=?,em_estoque=?,imagem_url=?,preco=?,sabor=? where id=?
+Hibernate: select s1_0.id,s1_0.descricao,s1_0.em_estoque,s1_0.imagem_url,s1_0.preco,s1_0.sabor from sorvetes s1_0

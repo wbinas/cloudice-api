@@ -1,20 +1,21 @@
 package com.sorveteria.cloudice.model;
 
 import jakarta.persistence.*;
+import java.math.BigDecimal;
 
-@Entity  // Diz que isso é uma tabela no banco
-@Table(name = "sorvetes")  // Nome da tabela
+@Entity
+@Table(name = "sorvetes")
 public class Sorvete {
 
-    @Id  // Chave primária
-    @GeneratedValue(strategy = GenerationType.IDENTITY)  // Auto incremento
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @Column(nullable = false, length = 100)
     private String sabor;
 
-    @Column(nullable = false)
-    private Double preco;
+    @Column(nullable = false, precision = 10, scale = 2)
+    private BigDecimal preco;
 
     @Column(length = 500)
     private String descricao;
@@ -22,11 +23,14 @@ public class Sorvete {
     @Column(name = "em_estoque")
     private Boolean emEstoque;
 
+    @Column(name = "imagem_url", length = 1000)
+    private String imagemUrl;
+
     // Construtores
     public Sorvete() {
     }
 
-    public Sorvete(String sabor, Double preco, String descricao, Boolean emEstoque) {
+    public Sorvete(String sabor, BigDecimal preco, String descricao, Boolean emEstoque) {
         this.sabor = sabor;
         this.preco = preco;
         this.descricao = descricao;
@@ -50,11 +54,11 @@ public class Sorvete {
         this.sabor = sabor;
     }
 
-    public Double getPreco() {
+    public BigDecimal getPreco() {
         return preco;
     }
 
-    public void setPreco(Double preco) {
+    public void setPreco(BigDecimal preco) {
         this.preco = preco;
     }
 
@@ -74,6 +78,14 @@ public class Sorvete {
         this.emEstoque = emEstoque;
     }
 
+    public String getImagemUrl() {
+        return imagemUrl;
+    }
+
+    public void setImagemUrl(String imagemUrl) {
+        this.imagemUrl = imagemUrl;
+    }
+
     @Override
     public String toString() {
         return "Sorvete{" +
@@ -82,6 +94,7 @@ public class Sorvete {
                 ", preco=" + preco +
                 ", descricao='" + descricao + '\'' +
                 ", emEstoque=" + emEstoque +
+                ", imagemUrl='" + imagemUrl + '\'' +
                 '}';
     }
 }

@@ -12,7 +12,10 @@ import java.util.Optional;
 
 @RestController  // Diz que isso é um controller REST
 @RequestMapping("/api/sorvetes")  // URL base: /api/sorvetes
-@CrossOrigin(origins = "*")  // Permite Angular acessar (CORS)
+@CrossOrigin(origins = {
+    "http://localhost:4200",
+    "http://sorveteria-cloudice-frontend.s3-website.us-east-2.amazonaws.com"
+})
 public class SorveteController {
 
     @Autowired

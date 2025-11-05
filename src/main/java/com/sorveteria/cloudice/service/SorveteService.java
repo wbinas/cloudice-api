@@ -49,6 +49,7 @@ public class SorveteService {
             sorvete.setPreco(sorveteAtualizado.getPreco());
             sorvete.setDescricao(sorveteAtualizado.getDescricao());
             sorvete.setEmEstoque(sorveteAtualizado.getEmEstoque());
+            sorvete.setImagemUrl(sorveteAtualizado.getImagemUrl()); 
             return repository.save(sorvete);
         }
 
